@@ -1,4 +1,12 @@
 
+<br />
+<br />
+<p align="center">
+<img src="https://github.com/Isabelbiologia/Unidad_didactica_2/blob/master/mapa_conceptos.png">
+<br />
+<br />
+
+
 
 ### OBJETIVOS:
 1.	Diferenciar la alimentación de la nutrición y los alimentos de los nutrientes, comprendiendo la relación de ambos conceptos con la salud de las personas.
