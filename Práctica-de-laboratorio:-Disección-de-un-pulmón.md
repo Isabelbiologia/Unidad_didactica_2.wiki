@@ -5,7 +5,7 @@
 3.	Diseccionar un pulmón. 
 
 
-##MATERIALES
+## MATERIALES
 
 1.	Aparato respiratorio de cordero o cerdo. 
 2.	Cubeta de disección. 
