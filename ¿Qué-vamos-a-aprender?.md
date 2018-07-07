@@ -1,4 +1,6 @@
-OBJETIVOS:
+
+
+### OBJETIVOS:
 1.	Diferenciar la alimentación de la nutrición y los alimentos de los nutrientes, comprendiendo la relación de ambos conceptos con la salud de las personas.
 2.	Suscitar actitudes de respeto hacia personas con trastornos nutricionales, tales como anorexia, bulimia, obesidad… fomentando las bases para una vida saludable. 
 3.	Clasificar los tipos de alimentos y de nutrientes sabiendo asignar a cada grupo su función característica.
