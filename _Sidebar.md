@@ -7,7 +7,6 @@
 [Práctica de laboratorio:Digestión química](https://github.com/Isabelbiologia/Unidad_didactica_2/wiki/Práctica-de-laboratorio:-Digestión-qu%C3%ADmica)  
 [Aparato respiratorio](https://github.com/Isabelbiologia/Unidad_didactica_2/wiki/Aparato-respiratorio)  
 [Práctica de laboratorio: Disección de un pulmón](https://github.com/Isabelbiologia/Unidad_didactica_2/wiki/Práctica-de-laboratorio:-Disección-de-un-pulmón)  
-[Para saber aún más]
-(https://github.com/Isabelbiologia/Unidad_didactica_2/wiki/Para-saber-aún-más)    
+[Para saber aún más](https://github.com/Isabelbiologia/Unidad_didactica_2/wiki/Para-saber-aún-más)    
 
 [¡Repasemos!](https://github.com/Isabelbiologia/Unidad_didactica_2/wiki/¡Repasemos!)
