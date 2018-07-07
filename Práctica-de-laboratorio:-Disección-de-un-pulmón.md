@@ -1,4 +1,4 @@
-## OBJETIVOS 
+### OBJETIVOS 
 
 1.	Observar la anatomía externa e interna del aparato respiratorio y en especial del pulmón. 
 2.	Identificar los diferentes órganos del aparato respiratorio y las partes de los pulmones. 
