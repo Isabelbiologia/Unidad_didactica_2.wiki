@@ -5,8 +5,7 @@
 <br />
 
 
-bla bla
-
+¿Conoces algún trastorno alimentario? ¿sabes en qué consiste? Te invito a conocer un poco más sobre ellos.
 <br />
 
 ### Lecturas para saber mas sobre los trastornos alimentarios
