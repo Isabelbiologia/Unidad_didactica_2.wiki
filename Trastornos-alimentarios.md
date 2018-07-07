@@ -9,7 +9,8 @@ bla bla
 
 <br />
 
-[**¿Que es la anorexia?**](http://www.acab.org/es/que-son-los-trastornos-de-la-conducta-alimentaria/anorexia) 
+### Lecturas para saber mas sobre los trastornos alimentarios
+[**1.¿Que es la anorexia?**](http://www.acab.org/es/que-son-los-trastornos-de-la-conducta-alimentaria/anorexia) 
 
 
-[**La anorexia y la bulimia**](https://www.efesalud.com/anorexia-o-bulimia-en-adolescentes/)
+[**2.La anorexia y la bulimia**](https://www.efesalud.com/anorexia-o-bulimia-en-adolescentes/)
