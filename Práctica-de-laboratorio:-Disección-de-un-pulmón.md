@@ -5,6 +5,17 @@
 3.	Diseccionar un pulmón. 
 
 
+
+
+<br />
+<br />
+<p align="center">
+<img src="https://github.com/Isabelbiologia/Unidad_didactica_2/blob/master/diseccionpulmon.jpg">
+<br />
+<br />
+
+
+
 ## MATERIALES
 
 1.	Aparato respiratorio de cordero o cerdo. 
