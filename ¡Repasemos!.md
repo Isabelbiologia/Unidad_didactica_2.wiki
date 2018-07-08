@@ -1,5 +1,4 @@
-
-### Rellena los siguientes mapas de los sistemas respiratorio y digestivo
+## Rellena los siguientes mapas de los sistemas respiratorio y digestivo
 
 
 <br />
